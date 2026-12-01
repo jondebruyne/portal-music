@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-01",
+  "status": "ready_copy_not_published",
+  "brand": {
+    "audience": "Productores y oyentes de electrónica uruguaya; bookings y sponsors tienen recorridos separados.",
+    "promise": "Producción, música y feedback desde la escena PORTAL.",
+    "pillars": [
+      "Producción en vivo",
+      "Demos y feedback",
+      "Artistas y escena"
+    ],
+    "voice": "Concreto y cercano, con créditos completos. Sin afirmar resultados que no se verificaron."
+  },
+  "source_verified": {
+    "title": "79 | Demo & Feedback",
+    "youtube_id": "5mO8wjGCZpw",
+    "date": "2026-11-30",
+    "url": "https://www.youtube.com/watch?v=5mO8wjGCZpw",
+    "channel": "Portal TV",
+    "description": "Escuchamos tu track que nos envies por nuestras redes sociales",
+    "participants": [],
+    "participants_note": "El título y la descripción públicos no acreditan artistas participantes; no se agregan perfiles sin una fuente verificable."
+  },
+  "posts": [
+    {
+      "purpose": "Entrada al episodio",
+      "audience": "Oyentes de electrónica",
+      "copy": "Ya está disponible PORTAL Stream 79: Demo & Feedback. Miralo completo en YouTube.",
+      "cta": "https://www.youtube.com/watch?v=5mO8wjGCZpw",
+      "ready": true
+    },
+    {
+      "purpose": "Aprendizaje concreto",
+      "audience": "Productores de electrónica",
+      "copy": null,
+      "cta": "https://www.youtube.com/watch?v=5mO8wjGCZpw",
+      "ready": false,
+      "reason": "No se escuchó ni transcribió el episodio en esta ejecución; no se formula un aprendizaje sin evidencia."
+    },
+    {
+      "purpose": "Invitación a demos",
+      "audience": "Productores de electrónica",
+      "copy": "¿Tenés un track para compartir? PORTAL Stream 79 propone un espacio de demo y feedback. Encontrá el episodio completo en YouTube.",
+      "cta": "https://www.youtube.com/watch?v=5mO8wjGCZpw",
+      "ready": true
+    }
+  ],
+  "learning": {
+    "copy": null,
+    "status": "not_created_no_verified_listening_or_transcript"
+  },
+  "clip": {
+    "source": "https://www.youtube.com/watch?v=5mO8wjGCZpw",
+    "source_local": null,
+    "subtitles_local": null,
+    "start_seconds": null,
+    "end_seconds": null,
+    "quote": null,
+    "rights_review": null,
+    "status": "not_created_no_verified_access_to_episode_content"
+  },
+  "measurement": {
+    "episode_views": null,
+    "demo_enquiries": null,
+    "booking_enquiries": null,
+    "sponsor_enquiries": null,
+    "manual_minutes": null,
+    "rule": "Las consultas se registran por separado; no se infieren ventas desde vistas."
+  },
+  "review_scope": {
+    "since": "2026-11-24T14:58:52.469Z",
+    "checked": [
+      "Portal TV",
+      "Enzo Paradiso: YouTube y SoundCloud",
+      "Maxov: YouTube y SoundCloud",
+      "Isma Pereyra: SoundCloud",
+      "Diego Degliotti: SoundCloud",
+      "Jon DeBruyne: SoundCloud",
+      "FRESCO y supports/remixes verificables"
+    ],
+    "new_verified": [
+      "Portal Stream 79 | Demo & Feedback"
+    ],
+    "no_new_verified": [
+      "sets de los cinco artistas",
+      "supports",
+      "remixes",
+      "episodios FRESCO"
+    ]
+  }
+}
